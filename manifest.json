@@ -1,0 +1,40 @@
+{
+    "id": "/",
+    "name": "Horse On Board",
+    "short_name": "Horse On Board",
+    "start_url": "/",
+    "scope": "/",
+    "display": "standalone",
+    "background_color": "#0E1A27",
+    "theme_color": "#0E1A27",
+    "description": "Move your horse, fill your truck. Free horse transport listings, offers from transporters, worldwide.",
+    "orientation": "portrait-primary",
+    "lang": "en",
+    "prefer_related_applications": false,
+    "categories": ["business", "lifestyle"],
+    "screenshots": [],
+    "icons": [
+        {
+            "src": "icons/Icon-192.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-512.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-maskable-192.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "maskable"
+        },
+        {
+            "src": "icons/Icon-maskable-512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "maskable"
+        }
+    ]
+}
