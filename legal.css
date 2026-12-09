@@ -26,3 +26,8 @@ th { color:var(--muted); font-weight:600; }
 .toc a { color:var(--steel); text-decoration:none; }
 footer { color:var(--muted); font-size:14px; border-top:1px solid var(--border); padding:18px 0 40px; }
 @media (max-width:560px) { table, thead, tbody, tr, th, td { display:block; } thead { display:none; } td { border:0; padding:3px 0; } tr { border-bottom:1px solid var(--border); padding:8px 0; } td:first-child { font-weight:700; } }
+/* Arapça (sağdan sola) sayfalar */
+[dir="rtl"] .langs { margin-left: 0; margin-right: auto; }
+[dir="rtl"] ul { padding-left: 0; padding-right: 22px; }
+[dir="rtl"] th, [dir="rtl"] td { text-align: right; }
+[dir="rtl"] body { font-family: Tahoma, "Segoe UI", Arial, sans-serif; }
