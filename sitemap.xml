@@ -3,16 +3,10 @@
   <url>
     <loc>https://horseonboard.com/</loc>
     <lastmod>2026-12-15</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>1.0</priority>
-  </url>
-  <url>
-    <loc>https://horseonboard.com/en/</loc>
-    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
+    <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://atgitsin.com.tr/at-tasima/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://horseonboard.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://horseonboard.com/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://horseonboard.com/de/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://horseonboard.com/fr/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://horseonboard.com/es/"/>
@@ -20,7 +14,7 @@
     <xhtml:link rel="alternate" hreflang="nl" href="https://horseonboard.com/nl/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://horseonboard.com/ru/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://horseonboard.com/ar/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://horseonboard.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://horseonboard.com/"/>
   </url>
   <url>
     <loc>https://horseonboard.com/de/</loc>
@@ -28,7 +22,7 @@
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://atgitsin.com.tr/at-tasima/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://horseonboard.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://horseonboard.com/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://horseonboard.com/de/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://horseonboard.com/fr/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://horseonboard.com/es/"/>
@@ -36,7 +30,7 @@
     <xhtml:link rel="alternate" hreflang="nl" href="https://horseonboard.com/nl/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://horseonboard.com/ru/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://horseonboard.com/ar/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://horseonboard.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://horseonboard.com/"/>
   </url>
   <url>
     <loc>https://horseonboard.com/fr/</loc>
@@ -44,7 +38,7 @@
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://atgitsin.com.tr/at-tasima/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://horseonboard.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://horseonboard.com/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://horseonboard.com/de/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://horseonboard.com/fr/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://horseonboard.com/es/"/>
@@ -52,7 +46,7 @@
     <xhtml:link rel="alternate" hreflang="nl" href="https://horseonboard.com/nl/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://horseonboard.com/ru/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://horseonboard.com/ar/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://horseonboard.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://horseonboard.com/"/>
   </url>
   <url>
     <loc>https://horseonboard.com/es/</loc>
@@ -60,7 +54,7 @@
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://atgitsin.com.tr/at-tasima/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://horseonboard.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://horseonboard.com/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://horseonboard.com/de/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://horseonboard.com/fr/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://horseonboard.com/es/"/>
@@ -68,7 +62,7 @@
     <xhtml:link rel="alternate" hreflang="nl" href="https://horseonboard.com/nl/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://horseonboard.com/ru/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://horseonboard.com/ar/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://horseonboard.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://horseonboard.com/"/>
   </url>
   <url>
     <loc>https://horseonboard.com/it/</loc>
@@ -76,7 +70,7 @@
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://atgitsin.com.tr/at-tasima/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://horseonboard.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://horseonboard.com/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://horseonboard.com/de/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://horseonboard.com/fr/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://horseonboard.com/es/"/>
@@ -84,7 +78,7 @@
     <xhtml:link rel="alternate" hreflang="nl" href="https://horseonboard.com/nl/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://horseonboard.com/ru/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://horseonboard.com/ar/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://horseonboard.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://horseonboard.com/"/>
   </url>
   <url>
     <loc>https://horseonboard.com/nl/</loc>
@@ -92,7 +86,7 @@
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://atgitsin.com.tr/at-tasima/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://horseonboard.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://horseonboard.com/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://horseonboard.com/de/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://horseonboard.com/fr/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://horseonboard.com/es/"/>
@@ -100,7 +94,7 @@
     <xhtml:link rel="alternate" hreflang="nl" href="https://horseonboard.com/nl/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://horseonboard.com/ru/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://horseonboard.com/ar/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://horseonboard.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://horseonboard.com/"/>
   </url>
   <url>
     <loc>https://horseonboard.com/ru/</loc>
@@ -108,7 +102,7 @@
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://atgitsin.com.tr/at-tasima/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://horseonboard.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://horseonboard.com/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://horseonboard.com/de/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://horseonboard.com/fr/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://horseonboard.com/es/"/>
@@ -116,7 +110,7 @@
     <xhtml:link rel="alternate" hreflang="nl" href="https://horseonboard.com/nl/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://horseonboard.com/ru/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://horseonboard.com/ar/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://horseonboard.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://horseonboard.com/"/>
   </url>
   <url>
     <loc>https://horseonboard.com/ar/</loc>
@@ -124,7 +118,7 @@
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://atgitsin.com.tr/at-tasima/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://horseonboard.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://horseonboard.com/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://horseonboard.com/de/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://horseonboard.com/fr/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://horseonboard.com/es/"/>
@@ -132,7 +126,7 @@
     <xhtml:link rel="alternate" hreflang="nl" href="https://horseonboard.com/nl/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://horseonboard.com/ru/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://horseonboard.com/ar/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://horseonboard.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://horseonboard.com/"/>
   </url>
   <url>
     <loc>https://horseonboard.com/gizlilik/en/</loc>

@@ -3,13 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Trasporto cavalli — Trova un trasportatore, annunci gratuiti | Horse On Board</title>
-<meta name="description" content="Horse On Board mette in contatto proprietari di cavalli e trasportatori in Europa, Turchia e nel mondo. Pubblica gratis, ricevi preventivi, confronta e prenota. Camion vuoti e viaggi di ritorno.">
-<meta name="keywords" content="trasporto cavalli, trasportatore cavalli, van cavalli, camion cavalli, costo trasporto cavallo, trasporto cavalli estero, trasporto cavalli Europa, viaggio di ritorno">
+<title>Trasporto cavalli: trova un trasportatore | Horse On Board</title>
+<meta name="description" content="Pubblica un annuncio gratuito e ricevi preventivi da trasportatori di cavalli in Europa e nel mondo. Confronta, senza commissioni.">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
 <link rel="canonical" href="https://horseonboard.com/it/">
   <link rel="alternate" hreflang="tr" href="https://atgitsin.com.tr/at-tasima/">
-  <link rel="alternate" hreflang="en" href="https://horseonboard.com/en/">
+  <link rel="alternate" hreflang="en" href="https://horseonboard.com/">
   <link rel="alternate" hreflang="de" href="https://horseonboard.com/de/">
   <link rel="alternate" hreflang="fr" href="https://horseonboard.com/fr/">
   <link rel="alternate" hreflang="es" href="https://horseonboard.com/es/">
@@ -17,19 +16,20 @@
   <link rel="alternate" hreflang="nl" href="https://horseonboard.com/nl/">
   <link rel="alternate" hreflang="ru" href="https://horseonboard.com/ru/">
   <link rel="alternate" hreflang="ar" href="https://horseonboard.com/ar/">
-  <link rel="alternate" hreflang="x-default" href="https://horseonboard.com/en/">
+  <link rel="alternate" hreflang="x-default" href="https://horseonboard.com/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Horse On Board">
 <meta property="og:url" content="https://horseonboard.com/it/">
-<meta property="og:title" content="Trasporto cavalli — Trova un trasportatore, annunci gratuiti | Horse On Board">
-<meta property="og:description" content="Horse On Board mette in contatto proprietari di cavalli e trasportatori in Europa, Turchia e nel mondo. Pubblica gratis, ricevi preventivi, confronta e prenota. Camion vuoti e viaggi di ritorno.">
+<meta property="og:title" content="Trasporto cavalli: trova un trasportatore | Horse On Board">
+<meta property="og:description" content="Pubblica un annuncio gratuito e ricevi preventivi da trasportatori di cavalli in Europa e nel mondo. Confronta, senza commissioni.">
 <meta property="og:image" content="https://horseonboard.com/icons/Icon-512.png">
 <meta property="og:locale" content="it_IT">
 <meta name="twitter:card" content="summary">
 <meta name="theme-color" content="#0E1A27">
 <link rel="icon" type="image/png" href="/favicon.png">
 <link rel="apple-touch-icon" href="/icons/Icon-192.png">
-<link rel="manifest" href="/manifest.json">
+<link rel="manifest" href="/app/manifest.json">
+
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -67,8 +67,8 @@
       "@type": "WebPage",
       "@id": "https://horseonboard.com/it/#page",
       "url": "https://horseonboard.com/it/",
-      "name": "Trasporto cavalli — Trova un trasportatore, annunci gratuiti | Horse On Board",
-      "description": "Horse On Board mette in contatto proprietari di cavalli e trasportatori in Europa, Turchia e nel mondo. Pubblica gratis, ricevi preventivi, confronta e prenota. Camion vuoti e viaggi di ritorno.",
+      "name": "Trasporto cavalli: trova un trasportatore | Horse On Board",
+      "description": "Pubblica un annuncio gratuito e ricevi preventivi da trasportatori di cavalli in Europa e nel mondo. Confronta, senza commissioni.",
       "inLanguage": "it",
       "isPartOf": {
         "@id": "https://horseonboard.com/#website"
@@ -223,8 +223,20 @@
   .wrap { max-width:960px; margin:0 auto; padding:0 20px; }
   header { border-bottom:1px solid var(--border); background:#0B1622; }
   header .wrap { display:flex; align-items:center; gap:12px; padding-top:12px; padding-bottom:12px; flex-wrap:wrap; }
+  header .logo { display:flex; align-items:center; gap:10px; text-decoration:none; }
   header img { width:42px; height:42px; border-radius:11px; }
-  header .brand { color:var(--text); text-decoration:none; font-weight:900; letter-spacing:.06em; font-size:18px; text-transform:uppercase; }
+  header .brand { color:var(--text); font-weight:900; letter-spacing:.06em; font-size:18px; text-transform:uppercase; }
+  header nav { display:flex; align-items:center; gap:16px; flex-wrap:wrap; font-size:15px; }
+  header nav > a { color:#C9D6E3; text-decoration:none; font-weight:600; }
+  header nav > a:hover, header nav > a:focus { color:#fff; text-decoration:underline; }
+  .lang { position:relative; }
+  .lang summary { cursor:pointer; color:#C9D6E3; font-weight:600; list-style:none; padding:4px 10px; border:1px solid var(--border); border-radius:16px; }
+  .lang summary::-webkit-details-marker { display:none; }
+  .lang summary::before { content:"🌐 "; }
+  .lang div { position:absolute; right:0; top:110%; background:var(--card); border:1px solid var(--border); border-radius:12px; padding:6px; display:grid; min-width:150px; z-index:5; }
+  .lang div a { color:var(--text); text-decoration:none; padding:6px 10px; border-radius:8px; }
+  .lang div a:hover, .lang div a:focus { background:rgba(255,255,255,.08); }
+  @media (max-width:640px) { header nav > a { display:none; } }
   header .open { margin-left:auto; background:var(--accent); color:#fff; text-decoration:none; font-weight:800; padding:9px 16px; border-radius:22px; font-size:15px; }
   .hero { padding:46px 0 26px; }
   h1 { font-size:clamp(28px,5vw,42px); line-height:1.15; margin:0 0 16px; }
@@ -245,26 +257,33 @@
   .faq p { margin:0; color:#C9D6E3; }
   .langs { color:var(--muted); font-size:15px; line-height:2; }
   .langs a { color:var(--steel); text-decoration:none; font-weight:600; }
-  footer { margin-top:50px; border-top:1px solid var(--border); padding:22px 0 44px; color:var(--muted); font-size:14px; }
+  footer { margin-top:50px; border-top:1px solid var(--border); padding:22px 0 44px; color:var(--muted); font-size:15px; }
+  footer h2 { font-size:20px; margin:0 0 10px; }
+  footer p { margin:0 0 10px; }
 </style>
 </head>
 <body>
 <header><div class="wrap">
-  <img src="/icons/Icon-192.png" alt="Horse On Board" width="42" height="42">
-  <a class="brand" href="/?dil=it">Horse On Board</a>
-  <a class="open" href="/?dil=it">Apri l'app</a>
+  <a class="logo" href="/"><img src="/icons/Icon-192.png" alt="" width="42" height="42"><span class="brand">Horse On Board</span></a>
+  <nav aria-label="Menu principale">
+    <a href="#how">Come funziona</a>
+    <a href="#faq">Domande frequenti</a>
+    <a href="#contact">Contatti</a>
+    <details class="lang"><summary>Italiano</summary><div><a href="https://horseonboard.com/" hreflang="en" lang="en">English</a><a href="https://horseonboard.com/de/" hreflang="de" lang="de">Deutsch</a><a href="https://horseonboard.com/fr/" hreflang="fr" lang="fr">Français</a><a href="https://horseonboard.com/es/" hreflang="es" lang="es">Español</a><a href="https://horseonboard.com/nl/" hreflang="nl" lang="nl">Nederlands</a><a href="https://horseonboard.com/ru/" hreflang="ru" lang="ru">Русский</a><a href="https://horseonboard.com/ar/" hreflang="ar" lang="ar">العربية</a></div></details>
+  </nav>
+  <a class="open" href="/app/?dil=it">Apri l'app</a>
 </div></header>
 <main class="wrap">
   <section class="hero">
     <h1>Trova un trasportatore di cavalli — annunci gratuiti, preventivi reali</h1>
     <p class="lead">Horse On Board è un marketplace gratuito che mette in contatto i proprietari di cavalli con trasportatori professionali. Indica dove deve andare il tuo cavallo e i trasportatori ti inviano offerte di prezzo; confrontale e scegli la migliore. I trasportatori possono pubblicare un van vuoto o un posto libero nel viaggio di ritorno. Per trasporti nazionali e internazionali.</p>
     <div class="cta">
-      <a class="btn primary" href="/?dil=it">Pubblica un annuncio gratis</a>
-      <a class="btn ghost" href="/?dil=it">Apri l'app</a>
+      <a class="btn primary" href="/app/?dil=it">Pubblica un annuncio gratis</a>
+      <a class="btn ghost" href="/app/?dil=it">Apri l'app</a>
     </div>
   </section>
 
-  <h2>Come funziona</h2>
+  <h2 id="how">Come funziona</h2>
   <ol class="steps">
     <li><h3>Pubblica un annuncio</h3><p>Partenza, arrivo, numero di cavalli e data. Pubblicare è gratis.</p></li>
     <li><h3>Confronta i preventivi</h3><p>I trasportatori inviano offerte di prezzo. Guarda foto del mezzo, valutazioni e commenti prima di scegliere.</p></li>
@@ -281,7 +300,7 @@
     <div class="card"><h3>9 lingue, in tutto il mondo</h3><p>In italiano, inglese, tedesco, francese, spagnolo, olandese, russo, arabo e turco.</p></div>
   </div>
 
-  <h2>Domande frequenti</h2>
+  <h2 id="faq">Domande frequenti</h2>
   <div class="faq">
     <h3>Cos'è Horse On Board?</h3>
     <p>Horse On Board è una piattaforma gratuita di annunci e preventivi che mette in contatto proprietari di cavalli e trasportatori. Puoi pubblicare un annuncio di cavallo da trasportare, di mezzo vuoto o di posto libero, e i trasportatori inviano offerte di prezzo.</p>
@@ -298,16 +317,20 @@
   </div>
 
   <div class="cta" style="margin-top:34px">
-    <a class="btn primary" href="/?dil=it">Pubblica un annuncio gratis</a>
+    <a class="btn primary" href="/app/?dil=it">Pubblica un annuncio gratis</a>
   </div>
 
   <h2>Altre lingue</h2>
-  <p class="langs"><a href="https://atgitsin.com.tr/at-tasima/" hreflang="tr" lang="tr">Türkçe</a> · <a href="https://horseonboard.com/en/" hreflang="en" lang="en">English</a> · <a href="https://horseonboard.com/de/" hreflang="de" lang="de">Deutsch</a> · <a href="https://horseonboard.com/fr/" hreflang="fr" lang="fr">Français</a> · <a href="https://horseonboard.com/es/" hreflang="es" lang="es">Español</a> · <b>Italiano</b> · <a href="https://horseonboard.com/nl/" hreflang="nl" lang="nl">Nederlands</a> · <a href="https://horseonboard.com/ru/" hreflang="ru" lang="ru">Русский</a> · <a href="https://horseonboard.com/ar/" hreflang="ar" lang="ar">العربية</a></p>
+  <p class="langs"><a href="https://horseonboard.com/" hreflang="en" lang="en">English</a> · <a href="https://horseonboard.com/de/" hreflang="de" lang="de">Deutsch</a> · <a href="https://horseonboard.com/fr/" hreflang="fr" lang="fr">Français</a> · <a href="https://horseonboard.com/es/" hreflang="es" lang="es">Español</a> · <b>Italiano</b> · <a href="https://horseonboard.com/nl/" hreflang="nl" lang="nl">Nederlands</a> · <a href="https://horseonboard.com/ru/" hreflang="ru" lang="ru">Русский</a> · <a href="https://horseonboard.com/ar/" hreflang="ar" lang="ar">العربية</a></p>
 </main>
-<footer><div class="wrap">
-  © 2026 VGA Lojistik İTH. İHR. LTD. ŞTİ. — Horse On Board ·
-  <a href="/gizlilik/it/">Informativa sulla privacy</a> · <a href="/kosullar/it/">Condizioni d'uso</a> ·
-  <a href="mailto:destek@atgitsin.com.tr">destek@atgitsin.com.tr</a>
+<footer id="contact"><div class="wrap">
+  <h2>Contatti</h2>
+  <p><strong>Horse On Board</strong> — VGA Lojistik İthalat İhracat Ltd. Şti.<br>
+  Modeka İş Merkezi, Yeşillik Cad. No: 228-230, Kat: 4, No: 416, Karabağlar / İzmir, Türkiye<br>
+  <a href="mailto:destek@atgitsin.com.tr">destek@atgitsin.com.tr</a></p>
+  <p><a href="/gizlilik/it/">Informativa sulla privacy</a> · <a href="/kosullar/it/">Condizioni d'uso</a></p>
+  <p>Türkiye: <a href="https://atgitsin.com.tr/at-tasima/" hreflang="tr" lang="tr">At Gitsin (atgitsin.com.tr)</a></p>
+  <p>© 2026 VGA Lojistik İthalat İhracat Ltd. Şti.</p>
 </div></footer>
 </body>
 </html>

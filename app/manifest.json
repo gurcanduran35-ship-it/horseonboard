@@ -2,7 +2,7 @@
     "id": "/",
     "name": "Horse On Board",
     "short_name": "Horse On Board",
-    "start_url": "/",
+    "start_url": "/app/",
     "scope": "/",
     "display": "standalone",
     "background_color": "#0E1A27",
