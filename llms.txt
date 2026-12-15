@@ -1,0 +1,39 @@
+# Horse On Board
+
+> Horse On Board connects horse owners with horse transporters across Europe, Türkiye and worldwide. Post a free listing, get quotes from transporters, compare and book. Empty horsebox and return-load listings.
+
+Horse On Board (horseonboard.com) is the international brand; its Turkish sister brand At Gitsin (atgitsin.com.tr) serves Türkiye. Both run on the same platform and share the same listings, operated by VGA Lojistik İthalat İhracat Ltd. Şti., İzmir, Türkiye. Free to use, no commission. Contact: destek@atgitsin.com.tr
+
+## Pages
+- [Find a horse transporter — free listings, real quotes](https://horseonboard.com/en/): Horse On Board connects horse owners with horse transporters across Europe, Türkiye and worldwide. Post a free listing, get quotes from transporters, compare and book. Empty horsebox and return-load listings.
+- [Pferdetransporteur finden — kostenlose Inserate, echte Angebote](https://horseonboard.com/de/): Horse On Board verbindet Pferdebesitzer mit Pferdetransporteuren in Europa, der Türkei und weltweit. Kostenlos inserieren, Angebote von Transporteuren erhalten, vergleichen und buchen. Leerfahrten und Rückladungen.
+- [Trouvez un transporteur de chevaux — annonces gratuites, vrais devis](https://horseonboard.com/fr/): Horse On Board met en relation propriétaires et transporteurs de chevaux en Europe, en Turquie et dans le monde. Publiez gratuitement, recevez des devis, comparez et réservez. Camions vides et retours à vide.
+- [Encuentra un transportista de caballos — anuncios gratis, presupuestos reales](https://horseonboard.com/es/): Horse On Board conecta a propietarios de caballos con transportistas en Europa, Turquía y todo el mundo. Publica gratis, recibe presupuestos, compara y reserva. Camiones vacíos y viajes de retorno.
+- [Trova un trasportatore di cavalli — annunci gratuiti, preventivi reali](https://horseonboard.com/it/): Horse On Board mette in contatto proprietari di cavalli e trasportatori in Europa, Turchia e nel mondo. Pubblica gratis, ricevi preventivi, confronta e prenota. Camion vuoti e viaggi di ritorno.
+- [Vind een paardentransporteur — gratis advertenties, echte offertes](https://horseonboard.com/nl/): Horse On Board brengt paardeneigenaren en paardentransporteurs samen in Europa, Turkije en wereldwijd. Gratis plaatsen, offertes ontvangen, vergelijken en boeken. Lege trailers en retourritten.
+- [Найдите перевозчика лошадей — бесплатные объявления, реальные цены](https://horseonboard.com/ru/): Horse On Board соединяет владельцев лошадей и перевозчиков в Европе, Турции и по всему миру. Разместите объявление бесплатно, получите предложения цены, сравните и договоритесь. Свободные коневозы и обратные рейсы.
+- [ابحث عن ناقل خيول — إعلانات مجانية وعروض أسعار حقيقية](https://horseonboard.com/ar/): تجمع Horse On Board بين ملاك الخيول وناقليها في أوروبا وتركيا والخليج وحول العالم. انشر إعلانك مجانًا، واحصل على عروض أسعار من الناقلين، وقارن واحجز. مركبات خيول فارغة ورحلات عودة.
+- [Web app](https://horseonboard.com/): Post listings, receive and compare offers
+
+## FAQ
+
+### What is Horse On Board?
+Horse On Board is a free listing and quote platform that connects horse owners with horse transporters. You can post a horse-to-transport listing, an empty vehicle listing or a free-space listing, and transporters send price offers.
+
+### How much does horse transport cost?
+The price depends on distance, number of horses, vehicle type and dates. On Horse On Board transporters send you quotes for your exact route, so you can compare real prices for free.
+
+### How do I find a horse transporter?
+Create a free account and post a listing for your horse. Transporters on or near your route are notified and send you offers.
+
+### Can I transport my horse internationally?
+Yes. You can add cities in any country to your route, for example Germany to Türkiye or France to Spain. The same listings are shared with At Gitsin users in Türkiye.
+
+### Is my phone number public?
+No. Your number is shared only with the person you make a deal with, after an offer or listing is accepted.
+
+### Is there a mobile app?
+Yes. Horse On Board installs on your phone as an app: tap "Install" on the site. On Android it installs in one tap; on iPhone add it from Safari with "Add to Home Screen".
+
+## Related
+- [At Gitsin (Türkiye, Turkish)](https://atgitsin.com.tr/at-tasima/)
