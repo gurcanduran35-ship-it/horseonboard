@@ -32,7 +32,7 @@
 <script>
 (function () {
   var l = location, q = new URLSearchParams(l.search), h = l.hash || '';
-  var keys = ['dil', 'lang', 'ilan', 'sekme', 'bolum', 'marka', 'code', 'error', 'error_description', 'token', 'token_hash', 'type', 'testw'];
+  var keys = ['dil', 'lang', 'ilan', 'sekme', 'bolum', 'marka', 'code', 'error', 'error_description', 'token', 'token_hash', 'type', 'testw', 'ac'];
   var app = keys.some(function (k) { return q.has(k); }) || /access_token|refresh_token|error=|^#\//.test(h) ||
     (window.matchMedia && matchMedia('(display-mode: standalone)').matches) || navigator.standalone === true;
   if (app) l.replace('/app/' + l.search + h);
@@ -216,6 +216,54 @@
             "@type": "Answer",
             "text": "Yes. Horse On Board installs on your phone as an app: tap \"Install\" on the site. On Android it installs in one tap; on iPhone add it from Safari with \"Add to Home Screen\"."
           }
+        },
+        {
+          "@type": "Question",
+          "name": "Is my horse insured during transport?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Horse On Board does not provide insurance and does not vet transporters. Before you agree, ask the transporter whether they have transport or liability insurance that covers horses, and get it in writing. Also check whether your own horse insurance covers transport."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What documents does my horse need?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "In the EU a horse travels with its equine passport, and crossing a border usually also needs an official veterinary health certificate. Commercial transporters need an authorisation under EU Regulation 1/2005. Rules differ between countries, so check with your vet or the local authority."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I pay?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "You pay the transporter directly, in the way you agree with them. Horse On Board takes no payments and no commission. Before the trip, agree in writing on the price, what it includes and when you pay."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I cancel my listing or a booking?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "You can remove your listing at any time under \"My listings\". If you cancel a transport you have already agreed, the deposit or cancellation terms you agreed with the transporter apply, so discuss them beforehand."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I join as a transporter?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Create a free account, then make offers on horse listings or post your empty vehicle or a free space on a return trip. There is no membership fee. After each completed job, the ratings and reviews from horse owners appear on your profile."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How does the voice listing work?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Voice listing currently understands Turkish only and is used on our Turkish site, At Gitsin. On Horse On Board you post with a short written form: from, to, date and number of horses."
+          }
         }
       ]
     }
@@ -253,6 +301,12 @@
   .btn { display:inline-block; padding:14px 22px; border-radius:14px; font-weight:800; text-decoration:none; font-size:17px; }
   .btn.primary { background:var(--green); color:#062015; }
   .btn.ghost { border:1px solid var(--border); color:var(--text); background:var(--card); }
+  .btn.carrier { background:var(--accent); color:#1E0E02; }
+  .btn:focus-visible, a:focus-visible, summary:focus-visible { outline:3px solid #fff; outline-offset:2px; }
+  .more { margin:12px 0 0; font-weight:700; }
+  .intro { color:#C9D6E3; max-width:760px; }
+  ul.routes { list-style:none; padding:0; display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:10px; }
+  ul.routes li { background:var(--card); border:1px solid var(--border); border-radius:12px; padding:12px 16px; font-weight:600; }
   h2 { font-size:26px; margin:42px 0 16px; color:var(--steel); }
   ol.steps { list-style:none; padding:0; display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:14px; counter-reset:s; }
   ol.steps li { background:var(--card); border:1px solid var(--border); border-radius:16px; padding:18px; counter-increment:s; }
@@ -286,17 +340,28 @@
     <h1>Find a horse transporter — free listings, real quotes</h1>
     <p class="lead">Horse On Board is a free marketplace that connects horse owners with professional horse transporters. Post where your horse needs to go and transporters send you price offers; compare them and pick the best. Transporters can list an empty horsebox or a free space on a return trip. Works for national and international horse transport.</p>
     <div class="cta">
-      <a class="btn primary" href="/app/">Post a free listing</a>
-      <a class="btn ghost" href="/app/">Open the app</a>
+      <a class="btn primary" href="/app/?ac=ilan">Move my horse — free listing</a>
+      <a class="btn carrier" href="/app/?ac=yuk">I'm a transporter — find loads</a>
     </div>
   </section>
 
-  <h2 id="how">How it works</h2>
+  <section id="how">
+  <h2>How it works for horse owners</h2>
   <ol class="steps">
     <li><h3>Post a listing</h3><p>Say where from, where to, how many horses and when. Posting is free.</p></li>
     <li><h3>Compare quotes</h3><p>Horse transporters send price offers. See their vehicle photos, ratings and reviews before you choose.</p></li>
     <li><h3>Agree and travel</h3><p>Once you accept an offer, both sides see each other's phone number. Share live location during the trip if you like.</p></li>
   </ol>
+  <p class="more"><a href="/app/?ac=ilan">Move my horse — free listing</a></p>
+
+  <h2>How it works for transporters</h2>
+  <ol class="steps">
+    <li><h3>Find horses to move</h3><p>Browse listings from horse owners by route and date, and get notified about new ones.</p></li>
+    <li><h3>Send your price</h3><p>Make an offer with your price. The horse owner sees your vehicle photos and ratings with it.</p></li>
+    <li><h3>Fill your return trip</h3><p>Post your empty vehicle or a free space on your way back, so owners going that way can find you.</p></li>
+  </ol>
+  <p class="more"><a href="/app/?ac=yuk">I'm a transporter — find loads</a></p>
+  </section>
 
   <h2>Why Horse On Board?</h2>
   <div class="grid">
@@ -307,6 +372,28 @@
     <div class="card"><h3>Empty horseboxes &amp; return loads</h3><p>Transporters list empty vehicles and free spaces to fill their return trip.</p></div>
     <div class="card"><h3>9 languages, worldwide</h3><p>Available in English, German, French, Spanish, Italian, Dutch, Russian, Arabic and Turkish.</p></div>
   </div>
+
+  <h2 id="trust">How trust works on Horse On Board</h2>
+  <p class="intro">Horse On Board is not a transport company. It is a marketplace that brings horse owners and transporters together. Trust is built from ratings and reviews left after real jobs.</p>
+  <div class="grid">
+    <div class="card"><h3>Ratings from real jobs</h3><p>After each transport, the horse owner and the transporter rate each other with stars and a comment. A transporter's rating builds up with every completed job.</p></div>
+    <div class="card"><h3>Phone shared only after a deal</h3><p>Your number is not public. It is shared only with the person you agree with, after the deal.</p></div>
+    <div class="card"><h3>You make the agreement</h3><p>Price, payment and terms are agreed between the horse owner and the transporter. Horse On Board takes no commission and handles no payments.</p></div>
+    <div class="card"><h3>Check before you agree</h3><p>Horse On Board does not vet transporters. Before you decide, look at ratings, reviews and vehicle photos, and ask the transporter for their authorisation and insurance documents.</p></div>
+  </div>
+
+  <h2 id="routes">Example routes</h2>
+  <p class="intro">Listings can run between any two cities, in any country. A few examples:</p>
+  <ul class="routes">
+    <li>Germany → Netherlands</li>
+    <li>Belgium → France</li>
+    <li>Ireland → United Kingdom</li>
+    <li>Germany → Türkiye</li>
+    <li>Netherlands → Spain</li>
+    <li>France → Italy</li>
+    <li>Poland → Germany</li>
+    <li>Austria → Italy</li>
+  </ul>
 
   <h2 id="faq">Frequently asked questions</h2>
   <div class="faq">
@@ -322,10 +409,23 @@
     <p>No. Your number is shared only with the person you make a deal with, after an offer or listing is accepted.</p>
     <h3>Is there a mobile app?</h3>
     <p>Yes. Horse On Board installs on your phone as an app: tap "Install" on the site. On Android it installs in one tap; on iPhone add it from Safari with "Add to Home Screen".</p>
+    <h3>Is my horse insured during transport?</h3>
+    <p>Horse On Board does not provide insurance and does not vet transporters. Before you agree, ask the transporter whether they have transport or liability insurance that covers horses, and get it in writing. Also check whether your own horse insurance covers transport.</p>
+    <h3>What documents does my horse need?</h3>
+    <p>In the EU a horse travels with its equine passport, and crossing a border usually also needs an official veterinary health certificate. Commercial transporters need an authorisation under EU Regulation 1/2005. Rules differ between countries, so check with your vet or the local authority.</p>
+    <h3>How do I pay?</h3>
+    <p>You pay the transporter directly, in the way you agree with them. Horse On Board takes no payments and no commission. Before the trip, agree in writing on the price, what it includes and when you pay.</p>
+    <h3>Can I cancel my listing or a booking?</h3>
+    <p>You can remove your listing at any time under "My listings". If you cancel a transport you have already agreed, the deposit or cancellation terms you agreed with the transporter apply, so discuss them beforehand.</p>
+    <h3>How do I join as a transporter?</h3>
+    <p>Create a free account, then make offers on horse listings or post your empty vehicle or a free space on a return trip. There is no membership fee. After each completed job, the ratings and reviews from horse owners appear on your profile.</p>
+    <h3>How does the voice listing work?</h3>
+    <p>Voice listing currently understands Turkish only and is used on our Turkish site, At Gitsin. On Horse On Board you post with a short written form: from, to, date and number of horses.</p>
   </div>
 
   <div class="cta" style="margin-top:34px">
-    <a class="btn primary" href="/app/">Post a free listing</a>
+    <a class="btn primary" href="/app/?ac=ilan">Move my horse — free listing</a>
+    <a class="btn carrier" href="/app/?ac=yuk">I'm a transporter — find loads</a>
   </div>
 
   <h2>Other languages</h2>

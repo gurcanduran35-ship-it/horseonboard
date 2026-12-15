@@ -208,6 +208,54 @@
             "@type": "Answer",
             "text": "Ja. Horse On Board installeer je als app op je telefoon: tik op de site op \"Installeren\". Op Android met één tik, op iPhone via Safari met \"Zet op beginscherm\"."
           }
+        },
+        {
+          "@type": "Question",
+          "name": "Is mijn paard verzekerd tijdens het transport?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Horse On Board biedt geen verzekering en controleert vervoerders niet. Vraag de vervoerder voor de afspraak of hij een transport- of aansprakelijkheidsverzekering heeft die paarden dekt, en laat dat op papier zetten. Kijk ook of je eigen paardenverzekering transport dekt."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Welke documenten heeft mijn paard nodig?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "In de EU reist een paard met zijn paardenpaspoort; bij het overschrijden van een grens is meestal ook een officieel gezondheidscertificaat nodig. Beroepsvervoerders hebben een vergunning nodig volgens EU-verordening 1/2005. De regels verschillen per land; vraag het je dierenarts of de bevoegde instantie."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Hoe betaal ik?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Je betaalt de vervoerder rechtstreeks, op de manier die jullie afspreken. Horse On Board neemt geen betalingen aan en rekent geen commissie. Leg voor de rit schriftelijk vast wat de prijs is, wat erbij inbegrepen is en wanneer je betaalt."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Kan ik mijn advertentie of een rit annuleren?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Je kunt je advertentie altijd verwijderen via „Mijn advertenties”. Annuleer je een al afgesproken transport, dan gelden de afspraken over aanbetaling of annuleringskosten die je met de vervoerder hebt gemaakt; bespreek die vooraf."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Hoe doe ik mee als vervoerder?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Maak een gratis account en doe biedingen op paardenadvertenties of plaats je lege voertuig of een vrije plek op een terugrit. Er is geen lidmaatschapsgeld. Na elke voltooide rit verschijnen de beoordelingen van paardeneigenaren op je profiel."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Hoe werkt de spraakadvertentie?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "De spraakadvertentie begrijpt voorlopig alleen Turks en wordt gebruikt op onze Turkse site At Gitsin. Op Horse On Board plaats je een advertentie met een kort formulier: van, naar, datum en aantal paarden."
+          }
         }
       ]
     }
@@ -245,6 +293,12 @@
   .btn { display:inline-block; padding:14px 22px; border-radius:14px; font-weight:800; text-decoration:none; font-size:17px; }
   .btn.primary { background:var(--green); color:#062015; }
   .btn.ghost { border:1px solid var(--border); color:var(--text); background:var(--card); }
+  .btn.carrier { background:var(--accent); color:#1E0E02; }
+  .btn:focus-visible, a:focus-visible, summary:focus-visible { outline:3px solid #fff; outline-offset:2px; }
+  .more { margin:12px 0 0; font-weight:700; }
+  .intro { color:#C9D6E3; max-width:760px; }
+  ul.routes { list-style:none; padding:0; display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:10px; }
+  ul.routes li { background:var(--card); border:1px solid var(--border); border-radius:12px; padding:12px 16px; font-weight:600; }
   h2 { font-size:26px; margin:42px 0 16px; color:var(--steel); }
   ol.steps { list-style:none; padding:0; display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:14px; counter-reset:s; }
   ol.steps li { background:var(--card); border:1px solid var(--border); border-radius:16px; padding:18px; counter-increment:s; }
@@ -278,17 +332,28 @@
     <h1>Vind een paardentransporteur — gratis advertenties, echte offertes</h1>
     <p class="lead">Horse On Board is een gratis marktplaats die paardeneigenaren verbindt met professionele paardentransporteurs. Geef aan waar je paard heen moet en transporteurs sturen je een prijsaanbod; vergelijk en kies het beste. Transporteurs kunnen een lege paardentrailer of een vrije plaats op een retourrit plaatsen. Voor nationaal en internationaal paardentransport.</p>
     <div class="cta">
-      <a class="btn primary" href="/app/?dil=nl">Gratis advertentie plaatsen</a>
-      <a class="btn ghost" href="/app/?dil=nl">App openen</a>
+      <a class="btn primary" href="/app/?dil=nl&ac=ilan">Mijn paard laten vervoeren — gratis advertentie</a>
+      <a class="btn carrier" href="/app/?dil=nl&ac=yuk">Ik ben vervoerder — vind ritten</a>
     </div>
   </section>
 
-  <h2 id="how">Zo werkt het</h2>
+  <section id="how">
+  <h2>Zo werkt het voor paardeneigenaren</h2>
   <ol class="steps">
     <li><h3>Plaats een advertentie</h3><p>Vanaf waar, naar waar, hoeveel paarden en wanneer. Plaatsen is gratis.</p></li>
     <li><h3>Vergelijk offertes</h3><p>Paardentransporteurs sturen een prijsaanbod. Bekijk voertuigfoto's, beoordelingen en opmerkingen voordat je kiest.</p></li>
     <li><h3>Spreek af en vertrek</h3><p>Na acceptatie van een aanbod zien beide partijen elkaars telefoonnummer. Deel desgewenst je live locatie tijdens de rit.</p></li>
   </ol>
+  <p class="more"><a href="/app/?dil=nl&ac=ilan">Mijn paard laten vervoeren — gratis advertentie</a></p>
+
+  <h2>Zo werkt het voor vervoerders</h2>
+  <ol class="steps">
+    <li><h3>Vind paarden om te vervoeren</h3><p>Bekijk advertenties van paardeneigenaren op route en datum en krijg een melding bij nieuwe.</p></li>
+    <li><h3>Stuur je prijs</h3><p>Doe een bod met je prijs. De eigenaar ziet daarbij de foto's van je voertuig en je beoordelingen.</p></li>
+    <li><h3>Vul je terugrit</h3><p>Plaats je lege voertuig of een vrije plek op de terugweg, zodat eigenaren die die kant op moeten je vinden.</p></li>
+  </ol>
+  <p class="more"><a href="/app/?dil=nl&ac=yuk">Ik ben vervoerder — vind ritten</a></p>
+  </section>
 
   <h2>Waarom Horse On Board?</h2>
   <div class="grid">
@@ -299,6 +364,28 @@
     <div class="card"><h3>Lege trailers en retourritten</h3><p>Transporteurs plaatsen lege voertuigen en vrije plaatsen om hun retourrit te vullen.</p></div>
     <div class="card"><h3>9 talen, wereldwijd</h3><p>In het Nederlands, Engels, Duits, Frans, Spaans, Italiaans, Russisch, Arabisch en Turks.</p></div>
   </div>
+
+  <h2 id="trust">Zo ontstaat vertrouwen op Horse On Board</h2>
+  <p class="intro">Horse On Board is geen transportbedrijf, maar een platform dat paardeneigenaren en vervoerders bij elkaar brengt. Vertrouwen ontstaat door beoordelingen na echte ritten.</p>
+  <div class="grid">
+    <div class="card"><h3>Beoordelingen van echte ritten</h3><p>Na elk transport beoordelen eigenaar en vervoerder elkaar met sterren en een opmerking. De beoordeling van een vervoerder groeit met elke voltooide rit.</p></div>
+    <div class="card"><h3>Nummer pas na de afspraak</h3><p>Je nummer is niet openbaar. Het wordt alleen gedeeld met degene met wie je een afspraak maakt, na de afspraak.</p></div>
+    <div class="card"><h3>Jullie maken de afspraak</h3><p>Prijs, betaling en voorwaarden spreken eigenaar en vervoerder samen af. Horse On Board rekent geen commissie en verwerkt geen betalingen.</p></div>
+    <div class="card"><h3>Controleer vooraf</h3><p>Horse On Board controleert vervoerders niet. Kijk voor je beslist naar beoordelingen, opmerkingen en voertuigfoto's, en vraag de vervoerder om zijn vergunning en verzekering.</p></div>
+  </div>
+
+  <h2 id="routes">Voorbeeldroutes</h2>
+  <p class="intro">Advertenties kunnen tussen elke twee steden lopen, in elk land. Een paar voorbeelden:</p>
+  <ul class="routes">
+    <li>Duitsland → Nederland</li>
+    <li>België → Frankrijk</li>
+    <li>Ierland → Verenigd Koninkrijk</li>
+    <li>Duitsland → Turkije</li>
+    <li>Nederland → Spanje</li>
+    <li>Frankrijk → Italië</li>
+    <li>Polen → Duitsland</li>
+    <li>Oostenrijk → Italië</li>
+  </ul>
 
   <h2 id="faq">Veelgestelde vragen</h2>
   <div class="faq">
@@ -314,10 +401,23 @@
     <p>Nee. Je nummer wordt alleen gedeeld met degene met wie je een afspraak maakt, nadat een aanbod of advertentie is geaccepteerd.</p>
     <h3>Is er een app?</h3>
     <p>Ja. Horse On Board installeer je als app op je telefoon: tik op de site op "Installeren". Op Android met één tik, op iPhone via Safari met "Zet op beginscherm".</p>
+    <h3>Is mijn paard verzekerd tijdens het transport?</h3>
+    <p>Horse On Board biedt geen verzekering en controleert vervoerders niet. Vraag de vervoerder voor de afspraak of hij een transport- of aansprakelijkheidsverzekering heeft die paarden dekt, en laat dat op papier zetten. Kijk ook of je eigen paardenverzekering transport dekt.</p>
+    <h3>Welke documenten heeft mijn paard nodig?</h3>
+    <p>In de EU reist een paard met zijn paardenpaspoort; bij het overschrijden van een grens is meestal ook een officieel gezondheidscertificaat nodig. Beroepsvervoerders hebben een vergunning nodig volgens EU-verordening 1/2005. De regels verschillen per land; vraag het je dierenarts of de bevoegde instantie.</p>
+    <h3>Hoe betaal ik?</h3>
+    <p>Je betaalt de vervoerder rechtstreeks, op de manier die jullie afspreken. Horse On Board neemt geen betalingen aan en rekent geen commissie. Leg voor de rit schriftelijk vast wat de prijs is, wat erbij inbegrepen is en wanneer je betaalt.</p>
+    <h3>Kan ik mijn advertentie of een rit annuleren?</h3>
+    <p>Je kunt je advertentie altijd verwijderen via „Mijn advertenties”. Annuleer je een al afgesproken transport, dan gelden de afspraken over aanbetaling of annuleringskosten die je met de vervoerder hebt gemaakt; bespreek die vooraf.</p>
+    <h3>Hoe doe ik mee als vervoerder?</h3>
+    <p>Maak een gratis account en doe biedingen op paardenadvertenties of plaats je lege voertuig of een vrije plek op een terugrit. Er is geen lidmaatschapsgeld. Na elke voltooide rit verschijnen de beoordelingen van paardeneigenaren op je profiel.</p>
+    <h3>Hoe werkt de spraakadvertentie?</h3>
+    <p>De spraakadvertentie begrijpt voorlopig alleen Turks en wordt gebruikt op onze Turkse site At Gitsin. Op Horse On Board plaats je een advertentie met een kort formulier: van, naar, datum en aantal paarden.</p>
   </div>
 
   <div class="cta" style="margin-top:34px">
-    <a class="btn primary" href="/app/?dil=nl">Gratis advertentie plaatsen</a>
+    <a class="btn primary" href="/app/?dil=nl&ac=ilan">Mijn paard laten vervoeren — gratis advertentie</a>
+    <a class="btn carrier" href="/app/?dil=nl&ac=yuk">Ik ben vervoerder — vind ritten</a>
   </div>
 
   <h2>Andere talen</h2>

@@ -35,5 +35,23 @@ No. Your number is shared only with the person you make a deal with, after an of
 ### Is there a mobile app?
 Yes. Horse On Board installs on your phone as an app: tap "Install" on the site. On Android it installs in one tap; on iPhone add it from Safari with "Add to Home Screen".
 
+### Is my horse insured during transport?
+Horse On Board does not provide insurance and does not vet transporters. Before you agree, ask the transporter whether they have transport or liability insurance that covers horses, and get it in writing. Also check whether your own horse insurance covers transport.
+
+### What documents does my horse need?
+In the EU a horse travels with its equine passport, and crossing a border usually also needs an official veterinary health certificate. Commercial transporters need an authorisation under EU Regulation 1/2005. Rules differ between countries, so check with your vet or the local authority.
+
+### How do I pay?
+You pay the transporter directly, in the way you agree with them. Horse On Board takes no payments and no commission. Before the trip, agree in writing on the price, what it includes and when you pay.
+
+### Can I cancel my listing or a booking?
+You can remove your listing at any time under "My listings". If you cancel a transport you have already agreed, the deposit or cancellation terms you agreed with the transporter apply, so discuss them beforehand.
+
+### How do I join as a transporter?
+Create a free account, then make offers on horse listings or post your empty vehicle or a free space on a return trip. There is no membership fee. After each completed job, the ratings and reviews from horse owners appear on your profile.
+
+### How does the voice listing work?
+Voice listing currently understands Turkish only and is used on our Turkish site, At Gitsin. On Horse On Board you post with a short written form: from, to, date and number of horses.
+
 ## Related
 - [At Gitsin (Türkiye, Turkish)](https://atgitsin.com.tr/at-tasima/)

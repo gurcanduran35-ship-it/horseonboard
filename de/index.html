@@ -208,6 +208,54 @@
             "@type": "Answer",
             "text": "Ja. Horse On Board lässt sich als App auf dem Handy installieren: Tippen Sie auf der Seite auf „Installieren“. Unter Android mit einem Tipp, auf dem iPhone über Safari mit „Zum Home-Bildschirm“."
           }
+        },
+        {
+          "@type": "Question",
+          "name": "Ist mein Pferd während des Transports versichert?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Horse On Board bietet keine Versicherung an und prüft Transporteure nicht. Fragen Sie den Transporteur vor der Einigung, ob er eine Transport- oder Haftpflichtversicherung hat, die Pferde abdeckt, und lassen Sie sich das schriftlich geben. Prüfen Sie auch, ob Ihre eigene Pferdeversicherung den Transport abdeckt."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Welche Dokumente braucht mein Pferd?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "In der EU reist ein Pferd mit seinem Equidenpass; beim Grenzübertritt ist meist zusätzlich eine amtliche Gesundheitsbescheinigung nötig. Gewerbliche Transporteure brauchen eine Zulassung nach der EU-Verordnung 1/2005. Die Regeln unterscheiden sich je nach Land, fragen Sie Ihren Tierarzt oder das Veterinäramt."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Wie bezahle ich?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sie bezahlen den Transporteur direkt, so wie Sie es vereinbaren. Horse On Board nimmt keine Zahlungen entgegen und keine Provision. Vereinbaren Sie vor der Fahrt schriftlich Preis, Leistungsumfang und Zahlungszeitpunkt."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Kann ich mein Inserat oder einen Auftrag stornieren?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ihr Inserat können Sie jederzeit unter „Meine Inserate“ entfernen. Wenn Sie einen bereits vereinbarten Transport absagen, gelten die mit dem Transporteur vereinbarten Bedingungen zu Anzahlung oder Stornogebühr; besprechen Sie diese vorher."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Wie werde ich als Transporteur aktiv?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Kostenloses Konto erstellen, dann Angebote auf Pferde-Inserate abgeben oder Ihr leeres Fahrzeug bzw. einen freien Platz auf der Rückfahrt inserieren. Es gibt keine Mitgliedsgebühr. Nach jedem erledigten Auftrag erscheinen die Bewertungen der Pferdebesitzer in Ihrem Profil."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Wie funktioniert das Sprach-Inserat?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Das Sprach-Inserat versteht derzeit nur Türkisch und wird auf unserer türkischen Seite At Gitsin genutzt. Auf Horse On Board inserieren Sie mit einem kurzen Formular: von, nach, Datum und Anzahl der Pferde."
+          }
         }
       ]
     }
@@ -245,6 +293,12 @@
   .btn { display:inline-block; padding:14px 22px; border-radius:14px; font-weight:800; text-decoration:none; font-size:17px; }
   .btn.primary { background:var(--green); color:#062015; }
   .btn.ghost { border:1px solid var(--border); color:var(--text); background:var(--card); }
+  .btn.carrier { background:var(--accent); color:#1E0E02; }
+  .btn:focus-visible, a:focus-visible, summary:focus-visible { outline:3px solid #fff; outline-offset:2px; }
+  .more { margin:12px 0 0; font-weight:700; }
+  .intro { color:#C9D6E3; max-width:760px; }
+  ul.routes { list-style:none; padding:0; display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:10px; }
+  ul.routes li { background:var(--card); border:1px solid var(--border); border-radius:12px; padding:12px 16px; font-weight:600; }
   h2 { font-size:26px; margin:42px 0 16px; color:var(--steel); }
   ol.steps { list-style:none; padding:0; display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:14px; counter-reset:s; }
   ol.steps li { background:var(--card); border:1px solid var(--border); border-radius:16px; padding:18px; counter-increment:s; }
@@ -278,17 +332,28 @@
     <h1>Pferdetransporteur finden — kostenlose Inserate, echte Angebote</h1>
     <p class="lead">Horse On Board ist ein kostenloser Marktplatz, der Pferdebesitzer mit professionellen Pferdetransporteuren zusammenbringt. Geben Sie an, wohin Ihr Pferd soll, und Transporteure schicken Ihnen Preisangebote; vergleichen Sie und wählen Sie das beste. Transporteure können einen leeren Pferdetransporter oder einen freien Platz auf der Rückfahrt inserieren. Für nationale und internationale Pferdetransporte.</p>
     <div class="cta">
-      <a class="btn primary" href="/app/?dil=de">Kostenlos inserieren</a>
-      <a class="btn ghost" href="/app/?dil=de">App öffnen</a>
+      <a class="btn primary" href="/app/?dil=de&ac=ilan">Pferd transportieren lassen — kostenlos inserieren</a>
+      <a class="btn carrier" href="/app/?dil=de&ac=yuk">Ich bin Transporteur — Aufträge finden</a>
     </div>
   </section>
 
-  <h2 id="how">So funktioniert es</h2>
+  <section id="how">
+  <h2>So funktioniert es für Pferdebesitzer</h2>
   <ol class="steps">
     <li><h3>Inserat aufgeben</h3><p>Von wo, wohin, wie viele Pferde und wann. Inserieren ist kostenlos.</p></li>
     <li><h3>Angebote vergleichen</h3><p>Pferdetransporteure schicken Preisangebote. Sehen Sie Fahrzeugfotos, Bewertungen und Kommentare, bevor Sie wählen.</p></li>
     <li><h3>Einigen und losfahren</h3><p>Nach Annahme eines Angebots sehen beide Seiten die Telefonnummer des anderen. Teilen Sie auf Wunsch den Live-Standort während der Fahrt.</p></li>
   </ol>
+  <p class="more"><a href="/app/?dil=de&ac=ilan">Pferd transportieren lassen — kostenlos inserieren</a></p>
+
+  <h2>So funktioniert es für Transporteure</h2>
+  <ol class="steps">
+    <li><h3>Pferde zum Transport finden</h3><p>Inserate von Pferdebesitzern nach Strecke und Datum durchsuchen und über neue benachrichtigt werden.</p></li>
+    <li><h3>Preis anbieten</h3><p>Machen Sie ein Angebot mit Ihrem Preis. Der Pferdebesitzer sieht dazu Ihre Fahrzeugfotos und Bewertungen.</p></li>
+    <li><h3>Rückfahrt auslasten</h3><p>Inserieren Sie Ihr leeres Fahrzeug oder einen freien Platz auf der Rückfahrt, damit Pferdebesitzer in diese Richtung Sie finden.</p></li>
+  </ol>
+  <p class="more"><a href="/app/?dil=de&ac=yuk">Ich bin Transporteur — Aufträge finden</a></p>
+  </section>
 
   <h2>Warum Horse On Board?</h2>
   <div class="grid">
@@ -299,6 +364,28 @@
     <div class="card"><h3>Leerfahrten &amp; Rückladungen</h3><p>Transporteure inserieren leere Fahrzeuge und freie Plätze für die Rückfahrt.</p></div>
     <div class="card"><h3>9 Sprachen, weltweit</h3><p>Auf Deutsch, Englisch, Französisch, Spanisch, Italienisch, Niederländisch, Russisch, Arabisch und Türkisch.</p></div>
   </div>
+
+  <h2 id="trust">So entsteht Vertrauen bei Horse On Board</h2>
+  <p class="intro">Horse On Board ist kein Transportunternehmen, sondern ein Marktplatz, der Pferdebesitzer und Transporteure zusammenbringt. Vertrauen entsteht durch Bewertungen nach echten Aufträgen.</p>
+  <div class="grid">
+    <div class="card"><h3>Bewertungen aus echten Aufträgen</h3><p>Nach jedem Transport bewerten sich Pferdebesitzer und Transporteur gegenseitig mit Sternen und Kommentar. Mit jedem erledigten Auftrag wächst die Bewertung des Transporteurs.</p></div>
+    <div class="card"><h3>Nummer erst nach der Einigung</h3><p>Ihre Telefonnummer ist nicht öffentlich. Sie wird nur mit Ihrem Vertragspartner geteilt, nach der Einigung.</p></div>
+    <div class="card"><h3>Sie vereinbaren selbst</h3><p>Preis, Zahlung und Bedingungen vereinbaren Pferdebesitzer und Transporteur direkt. Horse On Board nimmt keine Provision und wickelt keine Zahlungen ab.</p></div>
+    <div class="card"><h3>Vorher prüfen</h3><p>Horse On Board prüft Transporteure nicht. Sehen Sie sich vor der Entscheidung Bewertungen, Kommentare und Fahrzeugfotos an und lassen Sie sich Zulassung und Versicherung des Transporteurs zeigen.</p></div>
+  </div>
+
+  <h2 id="routes">Beispielstrecken</h2>
+  <p class="intro">Inserate sind zwischen zwei beliebigen Städten in jedem Land möglich. Einige Beispiele:</p>
+  <ul class="routes">
+    <li>Deutschland → Niederlande</li>
+    <li>Belgien → Frankreich</li>
+    <li>Irland → Vereinigtes Königreich</li>
+    <li>Deutschland → Türkei</li>
+    <li>Niederlande → Spanien</li>
+    <li>Frankreich → Italien</li>
+    <li>Polen → Deutschland</li>
+    <li>Österreich → Italien</li>
+  </ul>
 
   <h2 id="faq">Häufige Fragen</h2>
   <div class="faq">
@@ -314,10 +401,23 @@
     <p>Nein. Ihre Nummer wird nur mit Ihrem Vertragspartner geteilt, nachdem ein Angebot oder Inserat angenommen wurde.</p>
     <h3>Gibt es eine App?</h3>
     <p>Ja. Horse On Board lässt sich als App auf dem Handy installieren: Tippen Sie auf der Seite auf „Installieren“. Unter Android mit einem Tipp, auf dem iPhone über Safari mit „Zum Home-Bildschirm“.</p>
+    <h3>Ist mein Pferd während des Transports versichert?</h3>
+    <p>Horse On Board bietet keine Versicherung an und prüft Transporteure nicht. Fragen Sie den Transporteur vor der Einigung, ob er eine Transport- oder Haftpflichtversicherung hat, die Pferde abdeckt, und lassen Sie sich das schriftlich geben. Prüfen Sie auch, ob Ihre eigene Pferdeversicherung den Transport abdeckt.</p>
+    <h3>Welche Dokumente braucht mein Pferd?</h3>
+    <p>In der EU reist ein Pferd mit seinem Equidenpass; beim Grenzübertritt ist meist zusätzlich eine amtliche Gesundheitsbescheinigung nötig. Gewerbliche Transporteure brauchen eine Zulassung nach der EU-Verordnung 1/2005. Die Regeln unterscheiden sich je nach Land, fragen Sie Ihren Tierarzt oder das Veterinäramt.</p>
+    <h3>Wie bezahle ich?</h3>
+    <p>Sie bezahlen den Transporteur direkt, so wie Sie es vereinbaren. Horse On Board nimmt keine Zahlungen entgegen und keine Provision. Vereinbaren Sie vor der Fahrt schriftlich Preis, Leistungsumfang und Zahlungszeitpunkt.</p>
+    <h3>Kann ich mein Inserat oder einen Auftrag stornieren?</h3>
+    <p>Ihr Inserat können Sie jederzeit unter „Meine Inserate“ entfernen. Wenn Sie einen bereits vereinbarten Transport absagen, gelten die mit dem Transporteur vereinbarten Bedingungen zu Anzahlung oder Stornogebühr; besprechen Sie diese vorher.</p>
+    <h3>Wie werde ich als Transporteur aktiv?</h3>
+    <p>Kostenloses Konto erstellen, dann Angebote auf Pferde-Inserate abgeben oder Ihr leeres Fahrzeug bzw. einen freien Platz auf der Rückfahrt inserieren. Es gibt keine Mitgliedsgebühr. Nach jedem erledigten Auftrag erscheinen die Bewertungen der Pferdebesitzer in Ihrem Profil.</p>
+    <h3>Wie funktioniert das Sprach-Inserat?</h3>
+    <p>Das Sprach-Inserat versteht derzeit nur Türkisch und wird auf unserer türkischen Seite At Gitsin genutzt. Auf Horse On Board inserieren Sie mit einem kurzen Formular: von, nach, Datum und Anzahl der Pferde.</p>
   </div>
 
   <div class="cta" style="margin-top:34px">
-    <a class="btn primary" href="/app/?dil=de">Kostenlos inserieren</a>
+    <a class="btn primary" href="/app/?dil=de&ac=ilan">Pferd transportieren lassen — kostenlos inserieren</a>
+    <a class="btn carrier" href="/app/?dil=de&ac=yuk">Ich bin Transporteur — Aufträge finden</a>
   </div>
 
   <h2>Andere Sprachen</h2>

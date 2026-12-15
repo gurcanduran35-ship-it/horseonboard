@@ -208,6 +208,54 @@
             "@type": "Answer",
             "text": "Sì. Horse On Board si installa sul telefono come app: tocca «Installa» sul sito. Su Android con un tocco, su iPhone da Safari con «Aggiungi alla schermata Home»."
           }
+        },
+        {
+          "@type": "Question",
+          "name": "Il mio cavallo è assicurato durante il trasporto?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Horse On Board non offre assicurazioni e non verifica i trasportatori. Prima dell'accordo chiedi al trasportatore se ha un'assicurazione di trasporto o di responsabilità civile che copre i cavalli e fattela dare per iscritto. Verifica anche se la tua assicurazione del cavallo copre il trasporto."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Quali documenti servono per il mio cavallo?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Nell'UE un cavallo viaggia con il suo passaporto equino; per attraversare un confine di solito serve anche un certificato sanitario ufficiale. I trasportatori professionali devono essere autorizzati secondo il Regolamento (CE) 1/2005. Le regole cambiano da paese a paese: chiedi al tuo veterinario o all'autorità competente."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Come si paga?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Paghi direttamente il trasportatore, nel modo che concordate. Horse On Board non incassa pagamenti né commissioni. Prima del viaggio concordate per iscritto il prezzo, cosa include e quando si paga."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Posso annullare il mio annuncio o un trasporto?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Puoi ritirare il tuo annuncio in qualsiasi momento da «I miei annunci». Se annulli un trasporto già concordato valgono le condizioni di acconto o di annullamento pattuite con il trasportatore; parlatene prima."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Come partecipo come trasportatore?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Crea un account gratuito, poi fai offerte sugli annunci di cavalli o pubblica il tuo mezzo vuoto o un posto libero sul ritorno. Non c'è quota di iscrizione. Dopo ogni lavoro completato, le valutazioni e le recensioni dei proprietari compaiono sul tuo profilo."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Come funziona l'annuncio vocale?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "L'annuncio vocale per ora capisce solo il turco ed è usato sul nostro sito turco At Gitsin. Su Horse On Board pubblichi con un breve modulo: partenza, arrivo, data e numero di cavalli."
+          }
         }
       ]
     }
@@ -245,6 +293,12 @@
   .btn { display:inline-block; padding:14px 22px; border-radius:14px; font-weight:800; text-decoration:none; font-size:17px; }
   .btn.primary { background:var(--green); color:#062015; }
   .btn.ghost { border:1px solid var(--border); color:var(--text); background:var(--card); }
+  .btn.carrier { background:var(--accent); color:#1E0E02; }
+  .btn:focus-visible, a:focus-visible, summary:focus-visible { outline:3px solid #fff; outline-offset:2px; }
+  .more { margin:12px 0 0; font-weight:700; }
+  .intro { color:#C9D6E3; max-width:760px; }
+  ul.routes { list-style:none; padding:0; display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:10px; }
+  ul.routes li { background:var(--card); border:1px solid var(--border); border-radius:12px; padding:12px 16px; font-weight:600; }
   h2 { font-size:26px; margin:42px 0 16px; color:var(--steel); }
   ol.steps { list-style:none; padding:0; display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:14px; counter-reset:s; }
   ol.steps li { background:var(--card); border:1px solid var(--border); border-radius:16px; padding:18px; counter-increment:s; }
@@ -278,17 +332,28 @@
     <h1>Trova un trasportatore di cavalli — annunci gratuiti, preventivi reali</h1>
     <p class="lead">Horse On Board è un marketplace gratuito che mette in contatto i proprietari di cavalli con trasportatori professionali. Indica dove deve andare il tuo cavallo e i trasportatori ti inviano offerte di prezzo; confrontale e scegli la migliore. I trasportatori possono pubblicare un van vuoto o un posto libero nel viaggio di ritorno. Per trasporti nazionali e internazionali.</p>
     <div class="cta">
-      <a class="btn primary" href="/app/?dil=it">Pubblica un annuncio gratis</a>
-      <a class="btn ghost" href="/app/?dil=it">Apri l'app</a>
+      <a class="btn primary" href="/app/?dil=it&ac=ilan">Far trasportare il mio cavallo — annuncio gratuito</a>
+      <a class="btn carrier" href="/app/?dil=it&ac=yuk">Sono un trasportatore — trova carichi</a>
     </div>
   </section>
 
-  <h2 id="how">Come funziona</h2>
+  <section id="how">
+  <h2>Come funziona per i proprietari</h2>
   <ol class="steps">
     <li><h3>Pubblica un annuncio</h3><p>Partenza, arrivo, numero di cavalli e data. Pubblicare è gratis.</p></li>
     <li><h3>Confronta i preventivi</h3><p>I trasportatori inviano offerte di prezzo. Guarda foto del mezzo, valutazioni e commenti prima di scegliere.</p></li>
     <li><h3>Accordati e parti</h3><p>Accettata un'offerta, entrambe le parti vedono il telefono dell'altra. Se vuoi, condividi la posizione in tempo reale durante il viaggio.</p></li>
   </ol>
+  <p class="more"><a href="/app/?dil=it&ac=ilan">Far trasportare il mio cavallo — annuncio gratuito</a></p>
+
+  <h2>Come funziona per i trasportatori</h2>
+  <ol class="steps">
+    <li><h3>Trova cavalli da trasportare</h3><p>Consulta gli annunci dei proprietari per percorso e data e ricevi avvisi su quelli nuovi.</p></li>
+    <li><h3>Invia il tuo prezzo</h3><p>Fai un'offerta con il tuo prezzo. Il proprietario vede insieme le foto del tuo mezzo e le tue valutazioni.</p></li>
+    <li><h3>Riempi il viaggio di ritorno</h3><p>Pubblica il tuo mezzo vuoto o un posto libero sul ritorno, così i proprietari diretti in quella zona ti trovano.</p></li>
+  </ol>
+  <p class="more"><a href="/app/?dil=it&ac=yuk">Sono un trasportatore — trova carichi</a></p>
+  </section>
 
   <h2>Perché Horse On Board?</h2>
   <div class="grid">
@@ -299,6 +364,28 @@
     <div class="card"><h3>Mezzi vuoti e ritorni</h3><p>I trasportatori pubblicano mezzi vuoti e posti liberi per riempire il ritorno.</p></div>
     <div class="card"><h3>9 lingue, in tutto il mondo</h3><p>In italiano, inglese, tedesco, francese, spagnolo, olandese, russo, arabo e turco.</p></div>
   </div>
+
+  <h2 id="trust">Come nasce la fiducia su Horse On Board</h2>
+  <p class="intro">Horse On Board non è una ditta di trasporti, ma una piattaforma che mette in contatto proprietari di cavalli e trasportatori. La fiducia nasce dalle valutazioni e recensioni lasciate dopo lavori reali.</p>
+  <div class="grid">
+    <div class="card"><h3>Valutazioni da lavori reali</h3><p>Dopo ogni trasporto, proprietario e trasportatore si valutano a vicenda con stelle e un commento. La valutazione del trasportatore cresce con ogni lavoro completato.</p></div>
+    <div class="card"><h3>Numero condiviso solo dopo l'accordo</h3><p>Il tuo numero non è pubblico. Viene condiviso solo con la persona con cui ti accordi, dopo l'accordo.</p></div>
+    <div class="card"><h3>L'accordo lo fate voi</h3><p>Prezzo, pagamento e condizioni li concordano proprietario e trasportatore. Horse On Board non prende commissioni e non gestisce pagamenti.</p></div>
+    <div class="card"><h3>Verifica prima di accordarti</h3><p>Horse On Board non verifica i trasportatori. Prima di decidere guarda valutazioni, recensioni e foto del mezzo, e chiedi al trasportatore autorizzazione e assicurazione.</p></div>
+  </div>
+
+  <h2 id="routes">Percorsi di esempio</h2>
+  <p class="intro">Gli annunci possono collegare due città qualsiasi, in qualsiasi paese. Alcuni esempi:</p>
+  <ul class="routes">
+    <li>Germania → Paesi Bassi</li>
+    <li>Belgio → Francia</li>
+    <li>Irlanda → Regno Unito</li>
+    <li>Germania → Turchia</li>
+    <li>Paesi Bassi → Spagna</li>
+    <li>Francia → Italia</li>
+    <li>Polonia → Germania</li>
+    <li>Austria → Italia</li>
+  </ul>
 
   <h2 id="faq">Domande frequenti</h2>
   <div class="faq">
@@ -314,10 +401,23 @@
     <p>No. Il tuo numero è condiviso solo con la persona con cui concludi l'accordo, dopo l'accettazione di un'offerta o di un annuncio.</p>
     <h3>Esiste un'app?</h3>
     <p>Sì. Horse On Board si installa sul telefono come app: tocca «Installa» sul sito. Su Android con un tocco, su iPhone da Safari con «Aggiungi alla schermata Home».</p>
+    <h3>Il mio cavallo è assicurato durante il trasporto?</h3>
+    <p>Horse On Board non offre assicurazioni e non verifica i trasportatori. Prima dell'accordo chiedi al trasportatore se ha un'assicurazione di trasporto o di responsabilità civile che copre i cavalli e fattela dare per iscritto. Verifica anche se la tua assicurazione del cavallo copre il trasporto.</p>
+    <h3>Quali documenti servono per il mio cavallo?</h3>
+    <p>Nell'UE un cavallo viaggia con il suo passaporto equino; per attraversare un confine di solito serve anche un certificato sanitario ufficiale. I trasportatori professionali devono essere autorizzati secondo il Regolamento (CE) 1/2005. Le regole cambiano da paese a paese: chiedi al tuo veterinario o all'autorità competente.</p>
+    <h3>Come si paga?</h3>
+    <p>Paghi direttamente il trasportatore, nel modo che concordate. Horse On Board non incassa pagamenti né commissioni. Prima del viaggio concordate per iscritto il prezzo, cosa include e quando si paga.</p>
+    <h3>Posso annullare il mio annuncio o un trasporto?</h3>
+    <p>Puoi ritirare il tuo annuncio in qualsiasi momento da «I miei annunci». Se annulli un trasporto già concordato valgono le condizioni di acconto o di annullamento pattuite con il trasportatore; parlatene prima.</p>
+    <h3>Come partecipo come trasportatore?</h3>
+    <p>Crea un account gratuito, poi fai offerte sugli annunci di cavalli o pubblica il tuo mezzo vuoto o un posto libero sul ritorno. Non c'è quota di iscrizione. Dopo ogni lavoro completato, le valutazioni e le recensioni dei proprietari compaiono sul tuo profilo.</p>
+    <h3>Come funziona l'annuncio vocale?</h3>
+    <p>L'annuncio vocale per ora capisce solo il turco ed è usato sul nostro sito turco At Gitsin. Su Horse On Board pubblichi con un breve modulo: partenza, arrivo, data e numero di cavalli.</p>
   </div>
 
   <div class="cta" style="margin-top:34px">
-    <a class="btn primary" href="/app/?dil=it">Pubblica un annuncio gratis</a>
+    <a class="btn primary" href="/app/?dil=it&ac=ilan">Far trasportare il mio cavallo — annuncio gratuito</a>
+    <a class="btn carrier" href="/app/?dil=it&ac=yuk">Sono un trasportatore — trova carichi</a>
   </div>
 
   <h2>Altre lingue</h2>
