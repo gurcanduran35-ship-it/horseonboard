@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="it">
+<html lang="it" data-page-lang="it">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -30,6 +30,8 @@
 <link rel="apple-touch-icon" href="/icons/Icon-192.png">
 <link rel="manifest" href="/app/manifest.json">
 
+<script src="/consent.js"></script>
+<script>window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date()); gtag('config', 'G-9ZHTQK7TY7');</script>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -314,15 +316,19 @@
   footer { margin-top:50px; border-top:1px solid var(--border); padding:22px 0 44px; color:var(--muted); font-size:15px; }
   footer h2 { font-size:20px; margin:0 0 10px; }
   footer p { margin:0 0 10px; }
+  footer button.linkbtn { background:none; border:0; padding:0; color:var(--accent); font:inherit; text-decoration:underline; cursor:pointer; }
+  article { max-width:780px; padding:40px 0 10px; }
+  article h2 { font-size:22px; margin:32px 0 10px; }
+  article p { color:#C9D6E3; margin:0 0 12px; }
 </style>
 </head>
 <body>
 <header><div class="wrap">
-  <a class="logo" href="/"><img src="/icons/Icon-192.png" alt="" width="42" height="42"><span class="brand">Horse On Board</span></a>
+  <a class="logo" href="/it/"><img src="/icons/Icon-192.png" alt="" width="42" height="42"><span class="brand">Horse On Board</span></a>
   <nav aria-label="Menu principale">
-    <a href="#how">Come funziona</a>
-    <a href="#faq">Domande frequenti</a>
-    <a href="#contact">Contatti</a>
+    <a href="/it/#how">Come funziona</a>
+    <a href="/it/#faq">Domande frequenti</a>
+    <a href="/it/contact/">Contatti</a>
     <details class="lang"><summary>Italiano</summary><div><a href="https://horseonboard.com/" hreflang="en" lang="en">English</a><a href="https://horseonboard.com/de/" hreflang="de" lang="de">Deutsch</a><a href="https://horseonboard.com/fr/" hreflang="fr" lang="fr">Français</a><a href="https://horseonboard.com/es/" hreflang="es" lang="es">Español</a><a href="https://horseonboard.com/nl/" hreflang="nl" lang="nl">Nederlands</a><a href="https://horseonboard.com/ru/" hreflang="ru" lang="ru">Русский</a><a href="https://horseonboard.com/ar/" hreflang="ar" lang="ar">العربية</a></div></details>
   </nav>
   <a class="open" href="/app/?dil=it">Apri l'app</a>
@@ -424,11 +430,13 @@
   <p class="langs"><a href="https://horseonboard.com/" hreflang="en" lang="en">English</a> · <a href="https://horseonboard.com/de/" hreflang="de" lang="de">Deutsch</a> · <a href="https://horseonboard.com/fr/" hreflang="fr" lang="fr">Français</a> · <a href="https://horseonboard.com/es/" hreflang="es" lang="es">Español</a> · <b>Italiano</b> · <a href="https://horseonboard.com/nl/" hreflang="nl" lang="nl">Nederlands</a> · <a href="https://horseonboard.com/ru/" hreflang="ru" lang="ru">Русский</a> · <a href="https://horseonboard.com/ar/" hreflang="ar" lang="ar">العربية</a></p>
 </main>
 <footer id="contact"><div class="wrap">
-  <h2>Contatti</h2>
   <p><strong>Horse On Board</strong> — VGA Lojistik İthalat İhracat Ltd. Şti.<br>
   Modeka İş Merkezi, Yeşillik Cad. No: 228-230, Kat: 4, No: 416, Karabağlar / İzmir, Türkiye<br>
   <a href="mailto:destek@atgitsin.com.tr">destek@atgitsin.com.tr</a></p>
-  <p><a href="/gizlilik/it/">Informativa sulla privacy</a> · <a href="/kosullar/it/">Condizioni d'uso</a></p>
+  <p><a href="/it/about/">Chi siamo</a> · <a href="/it/contact/">Contatti</a> ·
+  <a href="/gizlilik/it/">Informativa sulla privacy</a> · <a href="/kosullar/it/">Condizioni d'uso</a> ·
+  <a href="/it/cookies/">Cookie policy</a> ·
+  <button type="button" class="linkbtn" onclick="agCookieSettings()">Impostazioni cookie</button></p>
   <p>Türkiye: <a href="https://atgitsin.com.tr/at-tasima/" hreflang="tr" lang="tr">At Gitsin (atgitsin.com.tr)</a></p>
   <p>© 2026 VGA Lojistik İthalat İhracat Ltd. Şti.</p>
 </div></footer>
